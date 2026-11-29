@@ -227,3 +227,6 @@ __marimo__/
 
 # Obsidian vault settings
 .obsidian/
+
+# pixi lockfile
+pixi.lock
