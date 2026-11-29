@@ -1,0 +1,11 @@
+[workspace]
+authors = ["Eblanken <erick.blankenberg@gmail.com>"]
+channels = ["conda-forge"]
+name = "Eblanken-Book-Notes_Algorithms-For-Validation_MJK-SMK-ALC-RJM"
+platforms = ["win-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+commitizen = ">=4.17.0,<5"
